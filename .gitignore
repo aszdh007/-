@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pkl
+*.pt
+*.onnx
+dataset_npz/
+dataset_preprocessed/
+.env
+.idea/
+.vscode/
+.DS_Store
+
+# examples
+examples/*.npz

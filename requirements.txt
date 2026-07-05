@@ -1,0 +1,5 @@
+mediapipe
+opencv-python
+numpy
+scikit-learn
+# 请根据你的系统手动安装适合的 torch/torchvision 版本（见 README）
